@@ -3,7 +3,7 @@
 #   NVIDIA (CUDA): pip install torch --index-url https://download.pytorch.org/whl/cu128
 #   AMD (ROCm, Linux): pip install torch --index-url https://download.pytorch.org/whl/rocm7.2
 #   CPU のみ:        pip install torch --index-url https://download.pytorch.org/whl/cpu
-transformers>=5.10
+transformers>=5.27.1
 accelerate>=1.16.0
 pillow>=10.2.0
 PyYAML>=6.0.1
