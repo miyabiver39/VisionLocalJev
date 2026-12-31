@@ -1,6 +1,6 @@
 # imajev 推論サーバー用 (torch は Dockerfile 側で GPU に合わせてインストールする)
 # RX 9060 XT + WSL2 + ROCm 7.2 で動作確認したバージョン
-transformers==5.17.0
+transformers==5.25.0
 peft==0.21.0
 accelerate==1.15.0
 safetensors==0.8.0
