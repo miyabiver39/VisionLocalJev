@@ -4,7 +4,7 @@
 #   AMD (ROCm, Linux): pip install torch --index-url https://download.pytorch.org/whl/rocm7.2
 #   CPU のみ:        pip install torch --index-url https://download.pytorch.org/whl/cpu
 transformers>=5.10
-accelerate>=1.10
+accelerate>=1.16.0
 pillow>=10.2.0
 PyYAML>=6.0.1
 # FP8 / INT4 (compressed-tensors) モデル [2][3][4] を使う場合に必要
