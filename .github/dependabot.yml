@@ -13,19 +13,8 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    versioning-strategy: increase-if-necessary # 下限だけを上げる PR を作らない
   - package-ecosystem: github-actions
-    directory: /
-    schedule:
-      interval: weekly
-      day: monday
-      time: "05:00"
-      timezone: Asia/Tokyo
-    cooldown:
-      default-days: 7 # 公開直後の悪性の版を避ける
-    groups:
-      minor-and-patch:
-        update-types: [minor, patch]
-  - package-ecosystem: docker
     directory: /
     schedule:
       interval: weekly
